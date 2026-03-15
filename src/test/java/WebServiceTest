@@ -1,0 +1,36 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:api="http://api.foodapp.com/">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <api:getRestaurantsByArea>
+         <arg0>Downtown</arg0>
+      </api:getRestaurantsByArea>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:api="http://api.foodapp.com/">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <api:getRestaurantRevenue>
+         <arg0>The Coffee Nook</arg0>
+      </api:getRestaurantRevenue>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:api="http://api.foodapp.com/">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <api:getRestaurantMenu>
+         <arg0>Pizza Palace</arg0>
+      </api:getRestaurantMenu>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:api="http://api.foodapp.com/">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <api:getGlobalStats/>
+   </soapenv:Body>
+</soapenv:Envelope>
