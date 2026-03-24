@@ -1,20 +1,20 @@
-The Coffee Nook|Downtown|owner1|Espresso,3.50,100;Latte,4.50,80;Muffin,3.00,40
-Burger Kingly|Uptown|owner2|Classic Burger,12.00,50;Fries,4.00,100;Shake,5.00,30
-Pizza Palace|Suburbs|owner3|Pepperoni Pizza,18.00,20;Garlic Knots,6.00,50;Coke,2.50,100
-Pasta Primavera|Downtown|owner4|Spaghetti,14.00,30;Lasagna,16.00,15;Wine,8.00,40
-Sushi Zen|Uptown|owner5|California Roll,8.00,60;Sashimi,12.00,40;Miso Soup,4.00,100
-Taco Town|Suburbs|owner6|Beef Taco,3.50,200;Nachos,7.00,80;Churros,4.00,60
-Steak House|Downtown|owner7|Ribeye,25.00,20;Mashed Potato,5.00,50;Salad,7.00,40
-Wok & Roll|Uptown|owner8|Fried Rice,10.00,100;Orange Chicken,12.00,50;Egg Roll,2.50,150
-Bagel Bite|Suburbs|owner9|Cream Cheese Bagel,5.00,100;Coffee,3.00,200;Oatmeal,6.00,40
-Curry Leaf|Downtown|owner10|Butter Chicken,15.00,40;Naan,3.00,150;Mango Lassi,5.00,60
-Donut Den|Uptown|owner11|Glazed Donut,1.50,200;Chocolate Donut,2.00,150;Milk,2.50,100
-Healthy Greens|Suburbs|owner12|Caesar Salad,10.00,40;Fruit Bowl,8.00,30;Smoothie,6.00,50
-Grill Master|Downtown|owner13|BBQ Ribs,20.00,25;Cornbread,4.00,60;Iced Tea,3.00,100
-Noodle Bar|Uptown|owner14|Ramen,13.00,40;Gyoza,6.00,80;Tea,2.00,200
-Ice Creamery|Suburbs|owner15|Vanilla Scoop,4.00,100;Sundae,7.00,40;Waffle Cone,1.50,150
-Chicken Shack|Downtown|owner16|Fried Chicken,11.00,60;Coleslaw,3.50,80;Biscuit,1.50,120
-The Deli|Uptown|owner17|Turkey Sandwich,9.00,50;Pickle,1.00,100;Chips,2.00,150
-Pancake House|Suburbs|owner18|Pancakes,10.00,40;Omelette,11.00,30;Orange Juice,4.00,80
-Seafood Cove|Downtown|owner19|Grilled Salmon,22.00,20;Shrimp Cocktail,12.00,30;Water,2.00,200
-Veggie Delight|Uptown|owner20|Veggie Burger,11.00,40;Sweet Potato Fries,5.00,80;Lemonade,3.00,100
+The Coffee Nook|Downtown|owner1|Espresso,3.5,97;Latte,4.5,77;Muffin,3.0,37
+Burger Kingly|Uptown|owner2|Classic Burger,12.0,50;Fries,4.0,100;Shake,5.0,30
+Pizza Palace|Suburbs|owner3|Pepperoni Pizza,18.0,20;Garlic Knots,6.0,50;Coke,2.5,100
+Pasta Primavera|Downtown|owner4|Spaghetti,14.0,30;Lasagna,16.0,15;Wine,8.0,40
+Sushi Zen|Uptown|owner5|California Roll,8.0,60;Sashimi,12.0,40;Miso Soup,4.0,100
+Taco Town|Suburbs|owner6|Beef Taco,3.5,200;Nachos,7.0,80;Churros,4.0,60
+Steak House|Downtown|owner7|Ribeye,25.0,20;Mashed Potato,5.0,50;Salad,7.0,40
+Wok & Roll|Uptown|owner8|Fried Rice,10.0,100;Orange Chicken,12.0,50;Egg Roll,2.5,150
+Bagel Bite|Suburbs|owner9|Cream Cheese Bagel,5.0,100;Coffee,3.0,200;Oatmeal,6.0,40
+Curry Leaf|Downtown|owner10|Butter Chicken,15.0,40;Naan,3.0,150;Mango Lassi,5.0,60
+Donut Den|Uptown|owner11|Glazed Donut,1.5,200;Chocolate Donut,2.0,150;Milk,2.5,100
+Healthy Greens|Suburbs|owner12|Caesar Salad,10.0,40;Fruit Bowl,8.0,30;Smoothie,6.0,50
+Grill Master|Downtown|owner13|BBQ Ribs,20.0,25;Cornbread,4.0,60;Iced Tea,3.0,100
+Noodle Bar|Uptown|owner14|Ramen,13.0,40;Gyoza,6.0,80;Tea,2.0,200
+Ice Creamery|Suburbs|owner15|Vanilla Scoop,4.0,100;Sundae,7.0,40;Waffle Cone,1.5,150
+Chicken Shack|Downtown|owner16|Fried Chicken,11.0,60;Coleslaw,3.5,80;Biscuit,1.5,120
+The Deli|Uptown|owner17|Turkey Sandwich,9.0,50;Pickle,1.0,100;Chips,2.0,150
+Pancake House|Suburbs|owner18|Pancakes,10.0,40;Omelette,11.0,30;Orange Juice,4.0,80
+Seafood Cove|Downtown|owner19|Grilled Salmon,22.0,20;Shrimp Cocktail,12.0,30;Water,2.0,200
+Veggie Delight|Uptown|owner20|Veggie Burger,11.0,40;Sweet Potato Fries,5.0,80;Lemonade,3.0,100

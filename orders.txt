@@ -28,3 +28,4 @@ customer1|Donut Den|Chocolate Donut:3@2.00|6.00|6.00
 customer2|Healthy Greens|Caesar Salad:1@10.00|10.00|9.00
 customer3|Grill Master|Cornbread:2@4.00|8.00|8.00
 customer4|Noodle Bar|Tea:3@2.00|6.00|5.40
+customer1|The Coffee Nook|Espresso:1@3.5,Latte:1@4.5,Muffin:1@3.0|11.00|9.90
