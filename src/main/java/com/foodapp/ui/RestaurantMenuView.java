@@ -9,7 +9,9 @@ import javafx.scene.layout.*;
 import javafx.stage.Stage;
 import java.io.*;
 import java.time.LocalDateTime;
+import java.util.ArrayList;
 import java.util.HashMap;
+import java.util.List;
 import java.util.Map;
 
 public class RestaurantMenuView {
@@ -143,26 +145,32 @@ public class RestaurantMenuView {
     }
 
     private void saveOrderToFile(double subtotal) {
+        // Note: using 'true' for append mode is correct
         try (BufferedWriter writer = new BufferedWriter(new FileWriter("orders.txt", true))) {
             StringBuilder sb = new StringBuilder();
-            // Format: Customer|Restaurant|Items:Qty@Price|OriginalTotal|FinalTotal
+
+            // 1. Build the base info
             sb.append(customerName).append("|")
                     .append(restaurant.getName()).append("|");
 
+            // 2. Build items list (Fixing the trailing comma)
+            List<String> itemStrings = new ArrayList<>();
             for (Map.Entry<MenuItem, Integer> entry : cart.entrySet()) {
-                sb.append(entry.getKey().getName())
-                        .append(":")
-                        .append(entry.getValue())
-                        .append("@")
-                        .append(entry.getKey().getPrice())
-                        .append(",");
+                itemStrings.add(entry.getKey().getName() + ":" +
+                        entry.getValue() + "@" +
+                        entry.getKey().getPrice());
             }
+            sb.append(String.join(",", itemStrings)); // No extra comma at the end!
 
+            // 3. Append totals
             sb.append("|").append(String.format("%.2f", subtotal))
                     .append("|").append(String.format("%.2f", finalTotal));
 
+            // 4. THE FIX: Always use write + newLine OR use a PrintWriter for println
             writer.write(sb.toString());
-            writer.newLine();
+            writer.newLine(); // This ensures the FILE is ready for the NEXT order
+            writer.flush();   // Forces the data to be written immediately
+
         } catch (IOException e) {
             System.err.println("Error saving order: " + e.getMessage());
         }
